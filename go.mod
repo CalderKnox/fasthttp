@@ -3,7 +3,7 @@ module github.com/valyala/fasthttp
 go 1.25.0
 
 require (
-	github.com/andybalholm/brotli v1.0.2
+	github.com/andybalholm/brotli v1.2.7
 	github.com/klauspost/compress v1.20.2
 	github.com/valyala/bytebufferpool v1.0.0
 	github.com/valyala/tcplisten v1.0.0
